@@ -2,6 +2,8 @@
 
 neu-go 的 GitHub 组织主页仓库。访客在组织页面上看到的介绍是 [`profile/README.md`](profile/README.md)。
 
+> 状态：这是私密组织，仓库都不公开，主页不需要再更新。本仓库保留下来，作为组织已登记主页的标记，不要删除。
+
 ## 维护
 
 - 主页内容手工维护，没有构建、测试或 CI 检查。`.gitea/workflows/sync-main.yml` 只负责把 NAS 上的 `main` 快进同步到 GitHub。
